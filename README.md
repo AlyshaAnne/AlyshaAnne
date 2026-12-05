@@ -39,7 +39,7 @@ Outside the digital realm, you'll find me playing guitar, tending to my aquarium
 
 <p align="center">
   <img src="./assets/skills/languages.svg" width="390" alt="Programming Languages: Python, Java, JavaScript, TypeScript, Dart, C#, C++, R, SQL" />&nbsp;&nbsp;
-  <img src="./assets/skills/software.svg" width="390" alt="Software Development: Flutter, React, Next.js, ASP.NET Core MVC" />
+  <img src="./assets/skills/software.svg" width="390" alt="Frameworks &amp; Libraries: Flutter, React, Next.js, ASP.NET Core MVC" />
 </p>
 <p align="center">
   <img src="./assets/skills/cloud.svg" width="390" alt="Cloud &amp; Databases: AWS EC2, AWS S3, AWS RDS, AWS Lambda, AWS API Gateway, SQL Server, SQLite" />&nbsp;&nbsp;

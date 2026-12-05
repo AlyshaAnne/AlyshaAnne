@@ -172,7 +172,53 @@ Outside the digital realm, you'll find me playing guitar, tending to my aquarium
 </details>
 <!-- END GENERATED: projects -->
 
+<!-- ─────────────────── 5 · JOURNEY (generated: scripts/build_timeline.py) ─────────────────── -->
+<!-- BEGIN GENERATED: timeline -->
+## 🧭 The Journey So Far
+
+*Every adventure begins somewhere.*
+
+<p align="center">
+  <img src="./assets/timeline/journey.svg" width="100%" alt="Woodland adventure timeline, newest first. Chapter 03 — Into Intelligent Systems: AI Intern, Rimautek (November 2026 – Present). Chapter 02 — First Steps into AI: AI Generalist Intern, JOM IT Technologies (August 2025 – December 2025). Chapter 01 — Where It All Began: Bachelor of Software Engineering (Hons), Asia Pacific University (APU) (Expected graduation: March 2027). Full text below." />
+</p>
+
+<details>
+<summary><b>📖 Read the journey as text</b> <sub>(easier on small screens)</sub></summary>
+
+<br>
+
+**Chapter 03 — Into Intelligent Systems** · *current chapter*
+<br>**Role:** AI Intern · **Company:** Rimautek · November 2026 – Present
+
+- Testing and evaluating AI-generated outputs and chatbot experiences.
+- Conducting user acceptance testing and documenting software issues.
+- Contributing to application development and workflow improvements.
+- Investigating functional requirements and software quality.
+
+`AI Evaluation` · `UAT` · `Software Development` · `Next.js`
+
+**Chapter 02 — First Steps into AI**
+<br>**Role:** AI Generalist Intern · **Company:** JOM IT Technologies · August 2025 – December 2025
+
+- Gained experience working within an AI startup environment.
+- Supported recruitment technology and product-related initiatives.
+- Conducted research, competitor analysis and digital content development.
+
+`AI Products` · `Research` · `Recruitment Technology`
+
+**Chapter 01 — Where It All Began**
+<br>**Qualification:** Bachelor of Software Engineering (Hons) · **Institution:** Asia Pacific University (APU) · Expected graduation: March 2027
+
+Developed foundations in software engineering, algorithms, cloud computing, distributed systems and application development through academic coursework and practical projects.
+
+`Software Engineering` · `Cloud Computing` · `Application Development`
+
+</details>
+
+<p align="center"><i>Many more adventures await...</i></p>
+<!-- END GENERATED: timeline -->
+
 <!--
   Upcoming sections (built phase by phase):
-  5 · Experience timeline   6 · GitHub analytics + snake   7 · Footer
+  6 · GitHub analytics + snake   7 · Footer
 -->

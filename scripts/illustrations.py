@@ -389,6 +389,101 @@ def scene_library(pc, rng):
     return [lt, (tx, 21)]
 
 
+# ---------------------------------------------------------------- timeline
+def _line(pc, x0, y0, x1, y1, c, step=1):
+    n = max(abs(x1 - x0), abs(y1 - y0))
+    for i in range(0, int(n) + 1, step):
+        t = i / n if n else 0
+        pc.px(round(x0 + (x1 - x0) * t), round(y0 + (y1 - y0) * t), c)
+
+
+def scene_station(pc, rng):
+    """Woodland research station: cabin, terminal and a glowing neural network."""
+    backdrop(pc, rng, moon=(88, 5))
+    pine(pc, 4, GROUND, 18, 9)
+    # cabin
+    pc.poly([(9, 16), (22, 8), (35, 16)], DEEP)
+    pc.rect(11, 16, 34, GROUND, MEDIUM)
+    pc.rect(11, 16, 34, 17, DARK)
+    for y in range(19, GROUND, 3):
+        pc.rect(11, y, 34, y + 1, DARK)
+    pc.rect(15, 20, 21, 25, DARK)                       # window
+    pc.rect(16, 21, 20, 24, VERDIGRIS)
+    pc.rect(25, 22, 30, GROUND, DARK)                   # door
+    pc.px(29, 26, MINT)
+    _line(pc, 30, 9, 30, 4, DARK)                       # antenna
+    pc.px(30, 3, VERDIGRIS)
+    # terminal on a desk
+    pc.rect(39, 26, 60, 28, DEEP)
+    pc.rect(40, 28, 41, GROUND, DARK)
+    pc.rect(58, 28, 59, GROUND, DARK)
+    pc.rect(42, 13, 57, 25, DARK)
+    pc.rect(43, 14, 56, 24, MEDIUM)
+    for (x, y, w, c) in [(45, 16, 6, VERDIGRIS), (45, 18, 9, MINT), (45, 20, 4, FOREST), (50, 20, 3, MINT)]:
+        pc.rect(x, y, x + w, y + 1, c)
+    pc.rect(45, 22, 47, 23, CREAM)                      # cursor
+    pc.rect(48, 25, 51, 26, DARK)
+    # neural network constellation
+    layers = [[(66, 8), (66, 15), (66, 22)], [(76, 5), (76, 12), (76, 19), (76, 26)], [(86, 11), (86, 20)]]
+    for a, b in zip(layers, layers[1:]):
+        for (x0, y0) in a:
+            for (x1, y1) in b:
+                _line(pc, x0, y0, x1, y1, DEEP, step=2)
+    lights = []
+    for layer in layers:
+        for (x, y) in layer:
+            pc.rect(x - 1, y - 1, x + 2, y + 2, VERDIGRIS)
+            pc.px(x, y, CREAM)
+            lights.append((x, y))
+    _line(pc, 57, 16, 65, 15, VERDIGRIS, step=2)       # terminal -> network
+    return [(49, 19)] + lights[::2]
+
+
+def scene_campsite(pc, rng):
+    """Explorer's campsite: tent, map board, open notebook and a lantern."""
+    backdrop(pc, rng, moon=(14, 6))
+    pine(pc, 90, GROUND, 20, 10)
+    pine(pc, 82, GROUND, 14, 8)
+    # tent
+    pc.poly([(26, GROUND), (40, 11), (54, GROUND)], DEEP)
+    pc.poly([(36, GROUND), (40, 17), (44, GROUND)], DARK)
+    _line(pc, 40, 11, 26, GROUND, FOREST)
+    _line(pc, 40, 11, 54, GROUND, MEDIUM)
+    pc.px(40, 10, MINT)
+    # map pinned to a board on posts
+    pc.rect(59, 10, 79, 24, DARK)
+    pc.rect(60, 11, 78, 23, CREAM)
+    pc.rect(60, 11, 78, 12, MINT)
+    for (x, y) in [(62, 21), (64, 19), (66, 19), (68, 17), (70, 16), (72, 14)]:
+        pc.px(x, y, DEEP)                                # dotted route
+    pc.px(74, 13, VERDIGRIS); pc.px(75, 14, VERDIGRIS); pc.px(75, 12, VERDIGRIS); pc.px(73, 14, VERDIGRIS)
+    pc.rect(63, 14, 66, 16, FOREST)                      # forest patch on map
+    pc.rect(61, 24, 62, GROUND, DARK)
+    pc.rect(76, 24, 77, GROUND, DARK)
+    # stump with lantern, open notebook on the ground
+    pc.rect(9, 26, 17, GROUND, MEDIUM)
+    pc.rect(9, 26, 17, 27, FOREST)
+    lt = lantern(pc, 12, 22)
+    pc.rect(58, 28, 64, 30, CREAM)
+    pc.rect(64, 28, 70, 30, MINT)
+    pc.px(64, 28, DEEP)
+    for x in (59, 61, 66, 68):
+        pc.px(x, 29, DEEP)
+    return [lt]
+
+
+def scene_grad_library(pc, rng):
+    """The woodland library, with a graduation cap resting on the book stack."""
+    lights = scene_library(pc, rng)
+    pc.rect(27, 21, 33, 23, DEEP)                        # cap base
+    pc.rect(24, 19, 36, 21, DARK)                        # board
+    pc.rect(24, 19, 36, 20, MINT)
+    pc.px(30, 19, VERDIGRIS)
+    pc.rect(35, 20, 36, 25, FOREST)                      # tassel
+    pc.px(35, 25, CREAM)
+    return lights
+
+
 SCENES = {
     "lab": scene_lab,
     "messengers": scene_messengers,
@@ -396,6 +491,9 @@ SCENES = {
     "market": scene_market,
     "warehouse": scene_warehouse,
     "library": scene_library,
+    "station": scene_station,
+    "campsite": scene_campsite,
+    "grad-library": scene_grad_library,
 }
 
 

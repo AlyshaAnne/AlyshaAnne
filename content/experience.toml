@@ -1,0 +1,73 @@
+# ═══════════════════════════════════════════════════════════════════════════
+#  The Journey So Far — single source of truth for the timeline
+# ═══════════════════════════════════════════════════════════════════════════
+#
+#  Rebuild after editing:   cd scripts && python build_timeline.py
+#
+#  ORDER   newest first (top of the trail = today). Chapter numbers are
+#          assigned automatically, counting up from the bottom block.
+#
+#  ADDING A MILESTONE
+#    1. Copy a [[milestone]] block and paste it ABOVE the newest one.
+#    2. Move `current = true` to the new block (only one should be current).
+#    3. Write only what is true and shareable. No metrics, no confidential
+#       company details, no invented responsibilities.
+#    4. Pick an `illustration` key, or add a scene to scripts/illustrations.py.
+#
+#  FIELDS
+#    id            short unique slug
+#    heading       chapter title shown in pixel font (≤ ~24 chars per line)
+#    label         "Role" | "Qualification" | "Milestone" (text version only)
+#    role          job title / qualification
+#    org           company / institution
+#    period        free text, e.g. "November 2026 – Present"
+#    current       true for the chapter Alysha is in now (glowing marker)
+#    points        bullet list   — and/or —
+#    description   one paragraph (used instead of / before bullets)
+#    tags          short pixel badges (max ~4)
+#    illustration  station | campsite | grad-library | lab | messengers |
+#                  cottages | market | warehouse | library
+# ═══════════════════════════════════════════════════════════════════════════
+
+[[milestone]]
+id = "rimautek"
+heading = "Into Intelligent Systems"
+label = "Role"
+role = "AI Intern"
+org = "Rimautek"
+period = "November 2026 – Present"
+current = true
+points = [
+  "Testing and evaluating AI-generated outputs and chatbot experiences.",
+  "Conducting user acceptance testing and documenting software issues.",
+  "Contributing to application development and workflow improvements.",
+  "Investigating functional requirements and software quality.",
+]
+tags = ["AI Evaluation", "UAT", "Software Development", "Next.js"]
+illustration = "station"
+
+[[milestone]]
+id = "jom-it"
+heading = "First Steps into AI"
+label = "Role"
+role = "AI Generalist Intern"
+org = "JOM IT Technologies"
+period = "August 2025 – December 2025"
+points = [
+  "Gained experience working within an AI startup environment.",
+  "Supported recruitment technology and product-related initiatives.",
+  "Conducted research, competitor analysis and digital content development.",
+]
+tags = ["AI Products", "Research", "Recruitment Technology"]
+illustration = "campsite"
+
+[[milestone]]
+id = "apu"
+heading = "Where It All Began"
+label = "Qualification"
+role = "Bachelor of Software Engineering (Hons)"
+org = "Asia Pacific University (APU)"
+period = "Expected graduation: March 2027"
+description = "Developed foundations in software engineering, algorithms, cloud computing, distributed systems and application development through academic coursework and practical projects."
+tags = ["Software Engineering", "Cloud Computing", "Application Development"]
+illustration = "grad-library"

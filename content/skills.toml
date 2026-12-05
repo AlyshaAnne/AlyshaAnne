@@ -1,0 +1,41 @@
+# Skills & Technologies shown on the profile.
+#
+# These are technologies Alysha has PRACTICAL experience with. They render as
+# solid forest-green badges. Technologies she is still learning belong in the
+# About Me "Currently exploring" row (dashed turquoise badges) — not here.
+#
+# Rules: no proficiency levels, percentages, years or certifications.
+# Removed permanently: Prolog, Drizzle ORM.
+#
+# icon  = one of: spellbook, hammer, cloud, axe, orb   (see scripts/build_cards.py)
+# Rebuild:  python scripts/build_cards.py
+
+[[category]]
+id = "languages"
+title = "Programming Languages"
+icon = "spellbook"
+items = ["Python", "Java", "JavaScript", "TypeScript", "Dart", "C#", "C++", "R", "SQL"]
+
+[[category]]
+id = "software"
+title = "Software Development"
+icon = "hammer"
+items = ["Flutter", "React", "Next.js", "ASP.NET Core MVC"]
+
+[[category]]
+id = "cloud"
+title = "Cloud & Databases"
+icon = "cloud"
+items = ["AWS EC2", "AWS S3", "AWS RDS", "AWS Lambda", "AWS API Gateway", "SQL Server", "SQLite"]
+
+[[category]]
+id = "tools"
+title = "Developer Tools"
+icon = "axe"
+items = ["Git", "GitHub", "VS Code", "Linux", "PowerShell"]
+
+[[category]]
+id = "ai"
+title = "Artificial Intelligence"
+icon = "orb"
+items = ["AI Testing", "AI Evaluation", "Prompt Engineering", "AI-assisted Development"]

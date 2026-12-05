@@ -1,0 +1,9 @@
+# Private design references (never publish)
+references/
+
+# Local planning notes (kept out of Git unless explicitly approved)
+PLANNING.local.md
+
+# Python build artefacts from the asset generators
+__pycache__/
+*.pyc

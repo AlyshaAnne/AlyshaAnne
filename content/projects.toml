@@ -1,0 +1,220 @@
+# ═══════════════════════════════════════════════════════════════════════════
+#  Profile projects — single source of truth for project cards + README
+# ═══════════════════════════════════════════════════════════════════════════
+#
+#  Rebuild everything after editing:   python scripts/build_cards.py
+#
+#  WHERE A PROJECT APPEARS  (field `section`)
+#    "featured"  → illustrated quest card + "technical highlights" dropdown
+#    "other"     → one line inside the collapsible "Other Projects" list
+#    "hidden"    → kept here for later, not shown anywhere
+#
+#  ORDER  → featured cards and other-project lines follow the order of the
+#           [[project]] blocks in this file. Move a block up/down to reorder.
+#           Card numbers (QUEST 01, 02 …) are assigned automatically.
+#
+#  ADDING A PROJECT
+#    1. Copy any [[project]] block below and edit the fields.
+#    2. Only write what the public repository actually shows. No invented
+#       features, results or individual contributions.
+#    3. Pick an `illustration` key (see list below) — or add a new drawing
+#       function in scripts/illustrations.py and register it in SCENES.
+#    4. Run `python scripts/build_cards.py`, then preview README.md.
+#
+#  FIELDS
+#    id            short unique slug; card file = assets/projects/<id>.svg
+#    section       "featured" | "other" | "hidden"
+#    title         display title (keep ≤ ~44 chars so it fits 2 card lines)
+#    repo          "owner/name" on GitHub (link is built from this)
+#    kind          "Academic" | "Personal" | "Internship" | "Open source" …
+#    team          "Individual" | "Group" | "" (empty = not yet confirmed;
+#                  shown as just the kind, never guessed)
+#    context       optional module / course / assignment line (details only)
+#    language      primary language shown in the Other Projects list
+#    tech          badges on the card (max ~6 short labels)
+#    summary       2–3 sentence card description (~230 chars max)
+#    highlights    bullet points for the dropdown (selectable README text)
+#    contribution  optional: what Alysha personally built in a group project
+#    illustration  scene key: lab | messengers | cottages | market |
+#                  warehouse | library   (featured cards only)
+# ═══════════════════════════════════════════════════════════════════════════
+
+
+# ─────────────────────────────── FEATURED ───────────────────────────────
+
+[[project]]
+id = "credit-risk"
+section = "featured"
+title = "Credit Risk Factor Analysis"
+repo = "AlyshaAnne/CreditRiskFactors_ImpactOnCreditClass"
+kind = "Academic"
+team = "Group"
+context = "Programming for Data Analysis (PFDA) group assignment"
+language = "R"
+tech = ["R", "ggplot2", "dplyr", "ANOVA"]
+summary = "Statistical analysis of a credit-risk dataset in R, exploring how credit amount relates to credit class, employment duration, job type and personal status."
+highlights = [
+  "Data cleaning: missing-value handling and IQR-based outlier removal, grouped by job and personal status",
+  "Visual exploration with `ggplot2` box plots (faceted by employment duration and personal status)",
+  "Hypothesis testing with two-way ANOVA (including interaction terms) and the Kruskal–Wallis test",
+  "Data wrangling with `dplyr`",
+]
+illustration = "lab"
+
+[[project]]
+id = "notification-system"
+section = "featured"
+title = "Cross-Platform Notification System"
+repo = "AlyshaAnne/cross-platform-notification-system"
+kind = "Academic"
+team = ""
+context = "Design Patterns module assignment (Year 3, Semester 1)"
+language = "Java"
+tech = ["Java", "Adapter", "Factory Method", "OOP"]
+summary = "Compares a tightly coupled notification manager with a refactored design that uses the Adapter and Factory Method patterns to improve portability across email, SMS and push channels."
+highlights = [
+  "Two implementations side by side: `simple-solution/` (conditional branching) and `refined-solution/`",
+  "Adapter pattern wraps each channel service behind a common `Notification` interface",
+  "Factory Method (`NotificationFactory` subclasses) decouples the manager from concrete channels",
+  "Channel delivery is simulated with console output to focus on the design",
+]
+illustration = "messengers"
+
+[[project]]
+id = "hrm-rmi"
+section = "featured"
+title = "Distributed HRM System"
+repo = "AlyshaAnne/HRM-RMI-System"
+kind = "Academic"
+team = "Group"
+context = "Distributed Computer Systems (CT024-3-3) group assignment"
+language = "Java"
+tech = ["Java RMI", "JavaFX", "PostgreSQL", "JDBC"]
+summary = "A client–server human resource management system: a JavaFX client calls a Java RMI service that stores data in PostgreSQL via JDBC."
+highlights = [
+  "Client → RMI server (`HRMServiceImpl`) → JDBC → PostgreSQL architecture, with shared DTOs and models",
+  "HR features: login, account activation/deactivation, employee registration and password-reset request handling",
+  "Employee profiles, family details, leave applications with approval workflow and leave balances",
+  "Monthly salary view and monthly / yearly HR reports",
+]
+illustration = "cottages"
+
+[[project]]
+id = "buybuy"
+section = "featured"
+title = "BuyBuy Tech Shopping App"
+repo = "AlyshaAnne/BuyBuy-Tech-Shopping-App-MAE-Group-35-"
+kind = "Academic"
+team = "Group"
+context = "Mobile App Engineering (CT124-3-2) group project, Group 35"
+language = "Dart"
+tech = ["Flutter", "Dart", "Firebase", "BLoC"]
+summary = "A Flutter mobile marketplace concept for new and certified second-hand tech, designed around usability, trust and sustainability, with Firebase authentication and data."
+highlights = [
+  "Firebase Authentication and Cloud Firestore",
+  "BLoC state management (`flutter_bloc`) and `auto_route` navigation",
+  "Browse by category and brand, product search, and a brand-new / second-hand filter",
+  "Product detail with image carousel, cart, favourites and profile screens",
+]
+illustration = "market"
+
+[[project]]
+id = "pots"
+section = "featured"
+title = "Procurement Order Tracking System"
+repo = "AlyshaAnne/ProcurementOrderTrackingSystem_POTS"
+kind = "Academic"
+team = "Group"
+context = "Object-Oriented Development with Java (OODJ) group assignment"
+language = "Java"
+tech = ["Java", "Swing", "OOP", "File I/O"]
+summary = "A Java desktop application simulating procurement order tracking for a Malaysian wholesaler, covering requisitions, item records and sales with text-file storage."
+highlights = [
+  "Java Swing forms built in NetBeans (main menu, requisition creation, item information, sales entry)",
+  "Role-based user authentication",
+  "Requisition handling and text-file persistence for users, items, requisitions and sales",
+]
+contribution = "Per the repository README: requisition-handling logic, the user authentication module, file load/save integration, testing and NetBeans project setup."
+illustration = "warehouse"
+
+[[project]]
+id = "tuition-centre"
+section = "featured"
+title = "Excellent Tuition Centre Management System"
+repo = "AlyshaAnne/Excellent-Tuition-Centre-Management-System"
+kind = "Academic"
+team = ""
+context = ""
+language = "Python"
+tech = ["Python", "CLI", "File I/O"]
+summary = "A Python command-line administration system for a tuition centre: admin login, tutor and receptionist records, tutor subject and level assignment, and a monthly income report."
+highlights = [
+  "Admin module: register, view and delete tutors and receptionists; assign tutors to subjects and levels",
+  "Monthly income report read from payment records; admin profile updates; login/logout",
+  "Plain-text file storage, created automatically on first run",
+  "Receptionist, tutor and student menus are outlined but not yet implemented",
+]
+illustration = "library"
+
+
+# ──────────────────────────────── OTHER ────────────────────────────────
+
+[[project]]
+id = "comt-shopping-cart"
+section = "other"
+title = "COMT Shopping Cart"
+repo = "AlyshaAnne/COMT_ShoppingCart_TheoryImplementation"
+kind = "Academic"
+team = ""
+context = "Computing Theory assignment"
+language = "Python"
+summary = "Command-line shopping cart demonstrating computing-theory concepts: categorised products, add/remove items, a recursively applied discount code and a delivery-fee rule."
+
+[[project]]
+id = "delicious-restaurant"
+section = "other"
+title = "Delicious Restaurant System"
+repo = "AlyshaAnne/DeliciousRestaurantSystem"
+kind = "Academic"
+team = "Group"
+context = "Introduction to Object-Oriented Programming (IOOP) group assignment"
+language = "C#"
+summary = "Customer-side Windows Forms screens (.NET Framework) for a restaurant system: registration, reservations, orders, cart and feedback, linked through a main menu."
+contribution = "Customer features section (per the repository README)."
+
+[[project]]
+id = "apuec"
+section = "other"
+title = "APUEC Management System"
+repo = "AlyshaAnne/APUEC_Management_System"
+kind = "Academic"
+team = "Group"
+context = "Data Structures assignment, Part 2 (Group 30)"
+language = "C++"
+summary = "Console system for running an esports tournament: match scheduling and player progression, CSV-backed player registration queues, VIP and general spectator queues (linked list and circular queue), and result logging."
+
+
+# ─────────────────────────────── HIDDEN ───────────────────────────────
+# Not shown yet. Move to "featured" or "other" when ready.
+
+[[project]]
+id = "pcos-wellness"
+section = "hidden"
+title = "PCOS Wellness App"
+repo = "AlyshaAnne/pcos_wellness"
+kind = "Academic"
+team = ""
+context = "Final Year Project"
+language = "Dart"
+summary = ""
+
+[[project]]
+id = "aplc-ev"
+section = "hidden"
+title = "APLC EV Dataset Analysis"
+repo = "AlyshaAnne/APLC-EV-Dataset"
+kind = "Academic"
+team = ""
+context = "APLC Phase 1 (imperative JavaScript)"
+language = "JavaScript"
+summary = ""

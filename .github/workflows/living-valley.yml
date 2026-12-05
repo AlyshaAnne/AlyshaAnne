@@ -1,0 +1,49 @@
+# The Living Valley — daily refresh of the GitHub statistics section.
+#
+# * Uses only the repository's built-in GITHUB_TOKEN (no personal token) and
+#   reads public data only.
+# * Fails without committing if the GitHub API is unavailable, so the last
+#   good statistics stay in place.
+# * Commits only when the generated files actually change (no timestamp-only
+#   commits): statistics, the weekly pond window, or the README text block.
+name: Living Valley
+
+on:
+  schedule:
+    - cron: "17 3 * * *"        # daily, 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write                # push the regenerated files; nothing else
+
+concurrency:
+  group: living-valley
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Fetch public GitHub statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/fetch_github_stats.py
+
+      - name: Build The Living Valley
+        run: python3 scripts/build_valley.py
+
+      - name: Commit if anything changed
+        run: |
+          git add data/github-stats.json assets/valley README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(valley): refresh GitHub statistics [skip ci]"
+          git push

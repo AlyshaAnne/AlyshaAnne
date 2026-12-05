@@ -7,3 +7,18 @@ PLANNING.local.md
 # Python build artefacts from the asset generators
 __pycache__/
 *.pyc
+
+# Interrupted atomic writes from fetch_github_stats.py
+*.tmp
+
+# Credentials and local environment (never publish)
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Editor / OS clutter
+.venv/
+.DS_Store
+Thumbs.db

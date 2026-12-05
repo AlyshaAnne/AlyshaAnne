@@ -1,0 +1,70 @@
+# ═══════════════════════════════════════════════════════════════════════════
+#  Find Me Beyond the Valley — portal cards (Phase 7)
+#  Rebuild:  cd scripts && python build_finale.py
+#
+#  Order = display order (rows of three, then the rest centred).
+#  To add a platform: copy a block, pick a `scene` (or add one in
+#  scripts/build_portals.py → SCENES), rebuild. To remove: delete the block.
+#  Only link to real, public, verified destinations. Never claim activity
+#  (models, datasets, articles, rankings) that does not exist.
+#
+#  FIELDS
+#    id        file name: assets/portals/<id>.svg
+#    name      platform name (pixel font, keep ≤ 14 characters)
+#    tagline   short line under the name
+#    url       destination (https://… or mailto:…)
+#    handle    what the card shows as the address
+#    button    call to action on the card
+#    scene     messenger | lab | observatory | journal | letter
+#    alt       description of the illustration for screen readers
+# ═══════════════════════════════════════════════════════════════════════════
+
+[[portal]]
+id = "linkedin"
+name = "LinkedIn"
+tagline = "Professional adventures"
+url = "https://www.linkedin.com/in/alysha-anne-ariventran-117a01358/"
+handle = "in/alysha-anne-ariventran"
+button = "ENTER PORTAL"
+scene = "messenger"
+alt = "a woodland messenger station with a wooden mailbox, a lantern and a pile of letters"
+
+[[portal]]
+id = "huggingface"
+name = "Hugging Face"
+tagline = "The AI laboratory"
+url = "https://huggingface.co/forgthefrog"
+handle = "huggingface.co/forgthefrog"
+button = "ENTER PORTAL"
+scene = "lab"
+alt = "a magical woodland laboratory with glowing crystals, a neural-network board and bubbling potion bottles"
+
+[[portal]]
+id = "kaggle"
+name = "Kaggle"
+tagline = "Data-driven discoveries"
+url = "https://www.kaggle.com/alyshaanneariventran"
+handle = "kaggle.com/alyshaanneariventran"
+button = "ENTER PORTAL"
+scene = "observatory"
+alt = "an enchanted observatory with a telescope, a chart board and glowing instruments under the stars"
+
+[[portal]]
+id = "devto"
+name = "DEV Community"
+tagline = "The wanderer's journal"
+url = "https://dev.to/forg_the_frog"
+handle = "dev.to/forg_the_frog"
+button = "ENTER PORTAL"
+scene = "journal"
+alt = "an open journal with a feather quill, an ink bottle and a candle"
+
+[[portal]]
+id = "email"
+name = "Email"
+tagline = "Send a little letter"
+url = "mailto:alyshaanneariventran1@gmail.com"
+handle = "alyshaanneariventran1@gmail.com"
+button = "SEND A LETTER"
+scene = "letter"
+alt = "a sealed parchment envelope with a frog-shaped wax seal among flowers and fireflies"

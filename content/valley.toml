@@ -1,0 +1,37 @@
+# ═══════════════════════════════════════════════════════════════════════════
+#  The Living Valley — data rules and forest settings
+#  Fetch:  python scripts/fetch_github_stats.py   Build:  python scripts/build_valley.py
+# ═══════════════════════════════════════════════════════════════════════════
+
+[data]
+login = "AlyshaAnne"
+
+# Repositories left out of the language forest. This profile repo is excluded
+# because its generated SVGs and Python generators are not project code.
+exclude_repos = ["AlyshaAnne/AlyshaAnne"]
+
+# Path-aware filtering: inside any folder that contains a pubspec.yaml (a
+# Flutter app), files under these platform folders are generated scaffolding
+# (`flutter create`) and their bytes are subtracted from that repo's totals.
+# Handwritten code anywhere else, in any language, is kept.
+flutter_scaffold_dirs = ["android", "ios", "linux", "macos", "windows", "web"]
+
+[forest]
+max_trees = 7            # largest languages get their own tree; the rest join "Other"
+min_share = 0.5          # percent; smaller languages are folded into "Other"
+
+# Tree species per language. Unknown languages cycle through `fallback`.
+[forest.species]
+Java = "pine"
+Python = "oak"
+Dart = "birch"
+R = "willow"
+JavaScript = "mushroom"
+"C++" = "crystal"
+"C#" = "cypress"
+HTML = "maple"
+TypeScript = "fir"
+Other = "shrub"
+
+[forest.fallback]
+cycle = ["fir", "maple", "oak", "pine"]

@@ -4,8 +4,6 @@
        alt="Pixel-art night scene by a lake: Moomin and Snufkin fan-art sitting by a turquoise campfire next to a tent, Big Bald the pacman frog on a lily pad, fireflies, and a constellation shaped like a neural network under the moon. Text: Alysha Anne — Building intelligent things, one commit at a time. AI Developer in the Making · Software Engineer · Creative Technologist." />
 </p>
 
-<!-- 2 · SOCIAL LINKS — coming soon (placeholders until real URLs are provided) -->
-
 <!-- ───────────────────────── 3 · ABOUT ME ───────────────────────── -->
 ## 🌿 About Me
 
@@ -218,7 +216,82 @@ Developed foundations in software engineering, algorithms, cloud computing, dist
 <p align="center"><i>Many more adventures await...</i></p>
 <!-- END GENERATED: timeline -->
 
-<!--
-  Upcoming sections (built phase by phase):
-  6 · GitHub analytics + snake   7 · Footer
--->
+<!-- ─────────────────── 6 · LIVING VALLEY (generated: scripts/build_valley.py) ─────────────────── -->
+<!-- BEGIN GENERATED: valley -->
+## 🌙 The Living Valley
+
+<sub>Grown from my public GitHub data and refreshed daily by GitHub Actions.</sub>
+<br><sub>⚠️ <b>Preview build:</b> these numbers were read from the public profile page; the daily workflow will replace them with GraphQL data.</sub>
+
+<p align="center"><img src="./assets/valley/grimoire.svg" width="100%" alt="The Adventurer&#x27;s Grimoire: 61 contributions since May 2024, 12 public repositories, 0 pull requests, 9 stars, current streak 1 day, longest streak 3 days." /></p>
+<p align="center"><img src="./assets/valley/forest.svg" width="100%" alt="The Skill Forest, language share of public repository code: Dart 58.9%, Java 30.2%, C++ 6.1%, JavaScript 1.5%, Python 1.5%, C# 1.2%, R 0.5%, Other 0.1%. Not a measure of proficiency." /></p>
+<p align="center"><img src="./assets/valley/pond.svg" width="100%" alt="Big Bald&#x27;s Enchanted Pond: contribution calendar as lily pads, 29 contributions in the last 52 complete weeks. Big Bald hops to the busiest days and catches insects. Every commit feeds the beast." /></p>
+
+### 🏆 Hall of Achievements
+
+<p align="center">
+<img src="./assets/valley/achievements/first-footprints.svg" width="190" alt="First Footprints: Make a first contribution. Unlocked on 21 May 2024" />&nbsp;
+<img src="./assets/valley/achievements/polyglot.svg" width="190" alt="The Polyglot: Five languages growing in the forest. Unlocked" />&nbsp;
+<img src="./assets/valley/achievements/forest-architect.svg" width="190" alt="Forest Architect: Ten public repositories. Unlocked" />&nbsp;
+<img src="./assets/valley/achievements/persistent-wanderer.svg" width="190" alt="Persistent Wanderer: A seven-day contribution streak. Locked — progress 3 of 7" />
+</p>
+<p align="center">
+<img src="./assets/valley/achievements/keeper-of-the-flame.svg" width="190" alt="Keeper of the Flame: 100 contributions. Locked — progress 61 of 100" />&nbsp;
+<img src="./assets/valley/achievements/frogs-favourite.svg" width="190" alt="Frog&#x27;s Favourite: 500 contributions. Locked — progress 61 of 500" />&nbsp;
+<img src="./assets/valley/achievements/master-of-mayhem.svg" width="190" alt="Master of Mayhem: 1,000 contributions. Locked — progress 61 of 1,000" />
+</p>
+
+<details>
+<summary><b>📜 Valley statistics as text</b></summary>
+
+<br>
+
+| Statistic | Value | Period / definition |
+|---|---:|---|
+| Contributions | 61 | All-time since joining (May 2024); the preview source cannot separate anonymised private contributions |
+| Contributions, last 52 weeks | 29 | 2025-11-30 – 2026-11-28 (complete weeks) |
+| Public repositories | 12 | Owned, public, not forks |
+| Pull requests | 0 | Public, all-time |
+| Stars earned | 9 | Across public repositories |
+| Current streak | 1 day | Consecutive days with ≥1 contribution; today counts once it has one |
+| Longest streak | 3 days | Since joining |
+
+**Skill Forest** — share of code in public repositories: Dart 58.9% · Java 30.2% · C++ 6.1% · JavaScript 1.5% · Python 1.5% · C# 1.2% · R 0.5% · Other 0.1%.
+Generated Flutter platform files are excluded per file path (C 2.1 KB, C++ 43.7 KB, CMake 29.6 KB, HTML 2.4 KB, Kotlin 0.4 KB, Objective-C 0.1 KB, Swift 4.7 KB); this profile repository is excluded. Language share is not a measure of proficiency.
+
+**Achievements**
+
+- ✅ **First Footprints** — Make a first contribution: Unlocked on 21 May 2024
+- ✅ **The Polyglot** — Five languages growing in the forest: Unlocked
+- ✅ **Forest Architect** — Ten public repositories: Unlocked
+- 🔒 **Persistent Wanderer** — A seven-day contribution streak: Locked — progress 3 of 7
+- 🔒 **Keeper of the Flame** — 100 contributions: Locked — progress 61 of 100
+- 🔒 **Frog's Favourite** — 500 contributions: Locked — progress 61 of 500
+- 🔒 **Master of Mayhem** — 1,000 contributions: Locked — progress 61 of 1,000
+
+<sub>Dates are GitHub contribution-calendar dates (UTC). Statistics last changed: 2026-12-05. Source: public profile page (preview).</sub>
+
+</details>
+<!-- END GENERATED: valley -->
+
+<!-- ─────────────────── 7 · FINALE (generated: scripts/build_finale.py) ─────────────────── -->
+<!-- BEGIN GENERATED: finale -->
+## 🌲 Find Me Beyond the Valley
+
+*Every trail leads somewhere new...*
+
+<p align="center">
+<a href="https://www.linkedin.com/in/alysha-anne-ariventran-117a01358/"><img src="./assets/portals/linkedin.svg" width="250" alt="LinkedIn — Professional adventures: a woodland messenger station with a wooden mailbox, a lantern and a pile of letters. in/alysha-anne-ariventran" /></a>&nbsp;
+<a href="https://huggingface.co/forgthefrog"><img src="./assets/portals/huggingface.svg" width="250" alt="Hugging Face — The AI laboratory: a magical woodland laboratory with glowing crystals, a neural-network board and bubbling potion bottles. huggingface.co/forgthefrog" /></a>&nbsp;
+<a href="https://www.kaggle.com/alyshaanneariventran"><img src="./assets/portals/kaggle.svg" width="250" alt="Kaggle — Data-driven discoveries: an enchanted observatory with a telescope, a chart board and glowing instruments under the stars. kaggle.com/alyshaanneariventran" /></a>
+</p>
+<p align="center">
+<a href="https://dev.to/forg_the_frog"><img src="./assets/portals/devto.svg" width="250" alt="DEV Community — The wanderer&#x27;s journal: an open journal with a feather quill, an ink bottle and a candle. dev.to/forg_the_frog" /></a>&nbsp;
+<a href="mailto:alyshaanneariventran1@gmail.com"><img src="./assets/portals/email.svg" width="250" alt="Email — Send a little letter: a sealed parchment envelope with a frog-shaped wax seal among flowers and fireflies. alyshaanneariventran1@gmail.com" /></a>
+</p>
+
+## 🌄 Until Our Next Adventure...
+
+<p align="center"><img src="./assets/footer/closing.svg" width="100%" alt="Closing scene: Moomin and Snufkin walk a moonlit woodland trail toward distant mountains, past a signpost reading More adventures ahead..., while Big Bald rests by a pond catching fireflies. Still exploring. Still learning. Still causing a little mayhem. Until our next adventure... — Forg" /></p>
+<!-- END GENERATED: finale -->
+

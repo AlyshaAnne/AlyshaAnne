@@ -1,0 +1,65 @@
+# ═══════════════════════════════════════════════════════════════════════════
+#  Hall of Achievements — unlock rules
+#  metric: contributions (all-time since joining, GitHub calendar total)
+#          languages     (languages in the filtered Skill Forest)
+#          public_repos  (owned, public, non-fork repositories)
+#          longest_streak (longest run of consecutive UTC days with ≥1 contribution)
+#  icon:   footprints | books | treehouse | lantern | flame | jar | chest
+#  Add one by copying a block; it appears in the hall in file order.
+# ═══════════════════════════════════════════════════════════════════════════
+
+[[achievement]]
+id = "first-footprints"
+name = "First Footprints"
+rule = "Make a first contribution"
+metric = "contributions"
+threshold = 1
+icon = "footprints"
+
+[[achievement]]
+id = "polyglot"
+name = "The Polyglot"
+rule = "Five languages growing in the forest"
+metric = "languages"
+threshold = 5
+icon = "books"
+
+[[achievement]]
+id = "forest-architect"
+name = "Forest Architect"
+rule = "Ten public repositories"
+metric = "public_repos"
+threshold = 10
+icon = "treehouse"
+
+[[achievement]]
+id = "persistent-wanderer"
+name = "Persistent Wanderer"
+rule = "A seven-day contribution streak"
+metric = "longest_streak"
+threshold = 7
+icon = "lantern"
+
+[[achievement]]
+id = "keeper-of-the-flame"
+name = "Keeper of the Flame"
+rule = "100 contributions"
+metric = "contributions"
+threshold = 100
+icon = "flame"
+
+[[achievement]]
+id = "frogs-favourite"
+name = "Frog's Favourite"
+rule = "500 contributions"
+metric = "contributions"
+threshold = 500
+icon = "jar"
+
+[[achievement]]
+id = "master-of-mayhem"
+name = "Master of Mayhem"
+rule = "1,000 contributions"
+metric = "contributions"
+threshold = 1000
+icon = "chest"

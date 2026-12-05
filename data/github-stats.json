@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "login": "AlyshaAnne",
- "source": "public-preview",
+ "source": "graphql",
  "joined": "2024-05-21",
- "contributions_total": 61,
- "private_anonymised": null,
+ "contributions_total": 64,
+ "private_anonymised": 0,
  "public_repos": 12,
  "stars": 9,
  "pull_requests": 0,
@@ -35,7 +35,7 @@
   "2026-07-16": 1,
   "2026-07-19": 2,
   "2026-07-21": 2,
-  "2026-12-05": 2
+  "2026-12-05": 5
  },
  "languages": [
   [

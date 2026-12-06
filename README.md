@@ -222,9 +222,9 @@ Developed foundations in software engineering, algorithms, cloud computing, dist
 
 <sub>Grown from my public GitHub data and refreshed daily by GitHub Actions.</sub>
 
-<p align="center"><img src="./assets/valley/grimoire.svg" width="100%" alt="The Adventurer&#x27;s Grimoire: 64 contributions since May 2024, 12 public repositories, 0 pull requests, 9 stars, current streak 1 day, longest streak 3 days." /></p>
+<p align="center"><img src="./assets/valley/grimoire.svg" width="100%" alt="The Adventurer&#x27;s Grimoire: 65 contributions since May 2024, 12 public repositories, 0 pull requests, 9 stars, current streak 1 day, longest streak 3 days." /></p>
 <p align="center"><img src="./assets/valley/forest.svg" width="100%" alt="The Skill Forest, language share of public repository code: Dart 58.9%, Java 30.2%, C++ 6.1%, JavaScript 1.5%, Python 1.5%, C# 1.2%, R 0.5%, Other 0.1%. Not a measure of proficiency." /></p>
-<p align="center"><img src="./assets/valley/pond.svg" width="100%" alt="Big Bald&#x27;s Enchanted Pond: contribution calendar as lily pads, 29 contributions in the last 52 complete weeks. Big Bald hops to the busiest days and catches insects. Every commit feeds the beast." /></p>
+<p align="center"><img src="./assets/valley/pond.svg" width="100%" alt="Big Bald&#x27;s Enchanted Pond: contribution calendar as lily pads, 35 contributions in the last 52 complete weeks. Big Bald hops to the busiest days and catches insects. Every commit feeds the beast." /></p>
 
 ### 🏆 Hall of Achievements
 
@@ -235,9 +235,9 @@ Developed foundations in software engineering, algorithms, cloud computing, dist
 <img src="./assets/valley/achievements/persistent-wanderer.svg" width="190" alt="Persistent Wanderer: A seven-day contribution streak. Locked — progress 3 of 7" />
 </p>
 <p align="center">
-<img src="./assets/valley/achievements/keeper-of-the-flame.svg" width="190" alt="Keeper of the Flame: 100 contributions. Locked — progress 64 of 100" />&nbsp;
-<img src="./assets/valley/achievements/frogs-favourite.svg" width="190" alt="Frog&#x27;s Favourite: 500 contributions. Locked — progress 64 of 500" />&nbsp;
-<img src="./assets/valley/achievements/master-of-mayhem.svg" width="190" alt="Master of Mayhem: 1,000 contributions. Locked — progress 64 of 1,000" />
+<img src="./assets/valley/achievements/keeper-of-the-flame.svg" width="190" alt="Keeper of the Flame: 100 contributions. Locked — progress 65 of 100" />&nbsp;
+<img src="./assets/valley/achievements/frogs-favourite.svg" width="190" alt="Frog&#x27;s Favourite: 500 contributions. Locked — progress 65 of 500" />&nbsp;
+<img src="./assets/valley/achievements/master-of-mayhem.svg" width="190" alt="Master of Mayhem: 1,000 contributions. Locked — progress 65 of 1,000" />
 </p>
 
 <details>
@@ -247,8 +247,8 @@ Developed foundations in software engineering, algorithms, cloud computing, dist
 
 | Statistic | Value | Period / definition |
 |---|---:|---|
-| Contributions | 64 | All-time since joining (May 2024); no anonymised private contributions are included |
-| Contributions, last 52 weeks | 29 | 2025-11-30 – 2026-11-28 (complete weeks) |
+| Contributions | 65 | All-time since joining (May 2024); no anonymised private contributions are included |
+| Contributions, last 52 weeks | 35 | 2025-12-07 – 2026-12-05 (complete weeks) |
 | Public repositories | 12 | Owned, public, not forks |
 | Pull requests | 0 | Public, all-time |
 | Stars earned | 9 | Across public repositories |
@@ -264,11 +264,11 @@ Generated Flutter platform files are excluded per file path (C 2.1 KB, C++ 43.7 
 - ✅ **The Polyglot** — Five languages growing in the forest: Unlocked
 - ✅ **Forest Architect** — Ten public repositories: Unlocked
 - 🔒 **Persistent Wanderer** — A seven-day contribution streak: Locked — progress 3 of 7
-- 🔒 **Keeper of the Flame** — 100 contributions: Locked — progress 64 of 100
-- 🔒 **Frog's Favourite** — 500 contributions: Locked — progress 64 of 500
-- 🔒 **Master of Mayhem** — 1,000 contributions: Locked — progress 64 of 1,000
+- 🔒 **Keeper of the Flame** — 100 contributions: Locked — progress 65 of 100
+- 🔒 **Frog's Favourite** — 500 contributions: Locked — progress 65 of 500
+- 🔒 **Master of Mayhem** — 1,000 contributions: Locked — progress 65 of 1,000
 
-<sub>Dates are GitHub contribution-calendar dates (UTC). Statistics last changed: 2026-12-05. Source: GitHub GraphQL API.</sub>
+<sub>Dates are GitHub contribution-calendar dates (UTC). Statistics last changed: 2026-12-06. Source: GitHub GraphQL API.</sub>
 
 </details>
 <!-- END GENERATED: valley -->

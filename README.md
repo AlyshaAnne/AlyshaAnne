@@ -222,7 +222,7 @@ Developed foundations in software engineering, algorithms, cloud computing, dist
 
 <sub>Grown from my public GitHub data and refreshed daily by GitHub Actions.</sub>
 
-<p align="center"><img src="./assets/valley/grimoire.svg" width="100%" alt="The Adventurer&#x27;s Grimoire: 65 contributions since May 2024, 12 public repositories, 0 pull requests, 9 stars, current streak 1 day, longest streak 3 days." /></p>
+<p align="center"><img src="./assets/valley/grimoire.svg" width="100%" alt="The Adventurer&#x27;s Grimoire: 65 contributions since May 2024, 12 public repositories, 0 pull requests, 9 stars, current streak 0 days, longest streak 3 days." /></p>
 <p align="center"><img src="./assets/valley/forest.svg" width="100%" alt="The Skill Forest, language share of public repository code: Dart 58.9%, Java 30.2%, C++ 6.1%, JavaScript 1.5%, Python 1.5%, C# 1.2%, R 0.5%, Other 0.1%. Not a measure of proficiency." /></p>
 <p align="center"><img src="./assets/valley/pond.svg" width="100%" alt="Big Bald&#x27;s Enchanted Pond: contribution calendar as lily pads, 35 contributions in the last 52 complete weeks. Big Bald hops to the busiest days and catches insects. Every commit feeds the beast." /></p>
 
@@ -252,7 +252,7 @@ Developed foundations in software engineering, algorithms, cloud computing, dist
 | Public repositories | 12 | Owned, public, not forks |
 | Pull requests | 0 | Public, all-time |
 | Stars earned | 9 | Across public repositories |
-| Current streak | 1 day | Consecutive days with ≥1 contribution; today counts once it has one |
+| Current streak | 0 days | Consecutive days with ≥1 contribution; today counts once it has one |
 | Longest streak | 3 days | Since joining |
 
 **Skill Forest** — share of code in public repositories: Dart 58.9% · Java 30.2% · C++ 6.1% · JavaScript 1.5% · Python 1.5% · C# 1.2% · R 0.5% · Other 0.1%.
@@ -268,7 +268,7 @@ Generated Flutter platform files are excluded per file path (C 2.1 KB, C++ 43.7 
 - 🔒 **Frog's Favourite** — 500 contributions: Locked — progress 65 of 500
 - 🔒 **Master of Mayhem** — 1,000 contributions: Locked — progress 65 of 1,000
 
-<sub>Dates are GitHub contribution-calendar dates (UTC). Statistics last changed: 2026-12-06. Source: GitHub GraphQL API.</sub>
+<sub>Dates are GitHub contribution-calendar dates (UTC). Statistics last changed: 2026-12-07. Source: GitHub GraphQL API.</sub>
 
 </details>
 <!-- END GENERATED: valley -->

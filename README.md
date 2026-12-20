@@ -248,7 +248,7 @@ Developed foundations in software engineering, algorithms, cloud computing, dist
 | Statistic | Value | Period / definition |
 |---|---:|---|
 | Contributions | 65 | All-time since joining (May 2024); no anonymised private contributions are included |
-| Contributions, last 52 weeks | 35 | 2025-12-14 – 2026-12-12 (complete weeks) |
+| Contributions, last 52 weeks | 35 | 2025-12-21 – 2026-12-19 (complete weeks) |
 | Public repositories | 12 | Owned, public, not forks |
 | Pull requests | 0 | Public, all-time |
 | Stars earned | 9 | Across public repositories |
